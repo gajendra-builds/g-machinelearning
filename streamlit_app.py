@@ -48,7 +48,7 @@ with st.expander('Input feattures'):
   input_penguins
 
 #Encode
-Encode = ['island' , 'sex']
+encode = ['island' , 'sex']
 df_penguins = pd.get_dummies(input_penguins, prefix=encode)
 
 
