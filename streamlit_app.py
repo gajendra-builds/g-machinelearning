@@ -14,9 +14,9 @@ with st.expander('Data'):
   X_raw = df.drop('species', axis=1)
   X_raw
 
-  st.write('**Y**')
-  Y_raw = df.species
-  Y_raw
+  st.write('**y**')
+  y_raw = df.species
+  y_raw
 
 with st.expander('Data Visualization'):
   st.scatter_chart(data=df, x='bill_length_mm', y='body_mass_g', color='species')
@@ -53,12 +53,12 @@ target_mapper = {'Adelie': 0,
 def target_encode(val):
   return target_mapper[val]
 
-Y = Y_raw.apply(target_encode)
-Y
-Y_raw
+y = y_raw.apply(target_encode)
+y
+y_raw
 
 with st.expander('Input features'):
-  st.write('**input penguin**')
+  st.write('**Input penguin**')
   input_df
   st.write('**Combined penguins data**')
   input_penguins
