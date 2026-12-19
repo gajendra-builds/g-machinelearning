@@ -56,15 +56,13 @@ def target_encode(val):
 Y = Y_raw.apply(target_encode)
 Y
 Y_raw
-  
-  
 
 with st.expander('Input features'):
   st.write('**input penguin**')
   input_df
   st.write('**Combined penguins data**')
   input_penguins
-  st.write('Encoded input penguin')
+  st.write('**Encoded input penguin**')
   input_row
 
 
