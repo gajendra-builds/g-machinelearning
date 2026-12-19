@@ -32,7 +32,7 @@ with st.sidebar:
   gender = st.selectbox('Gender', ('male', 'female'))
 
   # Create a Dataframe For Input Features
-  data = {'island' , island,
+  data = {'island': island,
           'bill_length_mm': bill_length_mm,
           'bill_depth_mm': bill_depth_mm,
           'flipper_lenght_mm': flipper_length_mm,
