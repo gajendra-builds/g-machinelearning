@@ -13,6 +13,7 @@ with st.expander('Data'):
 st.write('**X**')
 X = df.drop('Species', axis=1)
 X
-st.wrute('**Y**')
+
+st.write('**Y**')
 Y = df.species
 Y
