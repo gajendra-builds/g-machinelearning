@@ -91,7 +91,32 @@ df_prediction_proba.rename(columns={0: 'Adelie',
 
 # Display predicted species
 st.subheader('Predicted species')
-df_prediction_proba
+st.DataFrame(df_prediction_proba,
+            column_config={
+              'Adelie': st.column_config.progress_column(
+                'Adelie',
+                format='%f',
+                width='medium',
+                min_valur='0',
+                max_value='1'                
+              ),
+              'Chinsstrap': st.column_config.progress_column(
+                'Chinsstrap',
+                format='%f',
+                width='medium',
+                min_valur='0',
+                max_value='1'                
+              ),
+              'Gentoo': st.column_config.progress_column(
+                'Gentoo',
+                format='%f',
+                width='medium',
+                min_valur='0',
+                max_value='1'                
+              ),
+            }, hide_index=True)
+
+
 
 penguins_species = np.array(['Adelie', 'Chinstrap', 'Gentoo'])
 st.success(str(penguins_species[prediction][0]))
