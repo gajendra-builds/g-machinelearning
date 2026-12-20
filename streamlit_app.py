@@ -93,21 +93,21 @@ df_prediction_proba.rename(columns={0: 'Adelie',
 st.subheader('Predicted species')
 st.dataframe(df_prediction_proba,
             column_config={
-              'Adelie': st.column_config.progress_column(
+              'Adelie': st.column_config.progresscolumn(
                 'Adelie',
                 format='%f',
                 width='medium',
                 min_valur='0',
                 max_value='1'                
               ),
-              'Chinsstrap': st.column_config.progress_column(
+              'Chinsstrap': st.column_config.progresscolumn(
                 'Chinsstrap',
                 format='%f',
                 width='medium',
                 min_valur='0',
                 max_value='1'                
               ),
-              'Gentoo': st.column_config.progress_column(
+              'Gentoo': st.column_config.progresscolumn(
                 'Gentoo',
                 format='%f',
                 width='medium',
