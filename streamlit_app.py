@@ -100,8 +100,8 @@ st.dataframe(df_prediction_proba,
                 min_valur='0',
                 max_value='1'                
               ),
-              'Chinsstrap': st.column_config.progresscolumn(
-                'Chinsstrap',
+              'Chinstrap': st.column_config.progresscolumn(
+                'Chinstrap',
                 format='%f',
                 width='medium',
                 min_valur='0',
