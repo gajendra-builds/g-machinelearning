@@ -90,7 +90,7 @@ df_prediction_proba.rename(columns={0: 'Adelie',
                                     2: 'Gentoo'})
 
 # Display predicted species
-st.subheader('predicted species')
+st.subheader('Predicted species')
 df_prediction_proba
 
 penguins_species = np.array(['Adelie', 'Chinstrap', 'Gentoo'])
